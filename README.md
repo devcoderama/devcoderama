@@ -17,7 +17,7 @@
 ## ⚡ About Me
 
 - 👋 Hi, I'm **Ramadhan Wardiyana** — aka **ZeroSam** / `@devcoderama`
-- 🔥 Building **[SubSenpai](https://github.com/devcoderama/SubSenpai)** — anime, donghua & film streaming (Android + Web)
+- 🔥 Building **[SubSenpai](https://SubSenpai.web.id)** — anime, donghua & film streaming (Android + Web)
 - 🛒 Building **[SistemTopup](https://www.sistemtopup.store)** — game top-up store (Go backend + Svelte frontend)
 - ✂️ AI clipping pipelines — Whop Clip Ship, konten.com, YouTube Shorts automation
 - 🌱 Currently exploring: AI video clipping (PeakCut + Muse brain), open-source tools
